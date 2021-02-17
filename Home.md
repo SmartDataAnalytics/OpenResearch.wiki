@@ -1,0 +1,1 @@
+[OPENRESEARCH](https://www.openresearch.org) is it's own wiki in most respects
